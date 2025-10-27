@@ -1,0 +1,42 @@
+p {
+    color: darkmagenta;
+}
+
+body {
+    background-color: darkgoldenrod;
+    color: yellowgreen;
+    text-align: center;
+}
+
+nav a {
+    color: blue;
+    transition: 0.3s;
+    font-size: 30px;
+}
+
+a:hover {
+    color: pink;
+}
+
+button {
+    background-color: gold;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: olive;
+}
+
+button:focus {
+    background-color: black;
+}
+
+button:active {
+    background-color: aquamarine;
+}
+
+
+
+
+
